@@ -14,8 +14,18 @@ resultados de composición que tenga (humedad, grasa, proteínas, cenizas y otro
 
 Aparte, el trabajo usa mediciones de leche cruda de tambo y la temperatura diaria de Rafaela.
 
-Las empresas figuran como IND-nn, las marcas están codificadas y los números de envío, lote y otros identificadores se
-reemplazaron por códigos. Semilla 42 en todo el trabajo.
+## Anonimización
+
+Los datos se anonimizaron antes de publicarlos:
+
+- Las empresas figuran como IND-nn y las marcas están codificadas.
+- Los números de envío, lote, partida, orden, acta, artículo y demás identificadores que se detectaron, también dentro de
+  las descripciones, se reemplazaron por códigos. Un mismo identificador lleva siempre el mismo código.
+- Los números de remito de la leche cruda se quitaron.
+- Los resultados de los análisis y las fechas no se modificaron.
+
+Los códigos no tienen significado propio y las equivalencias no se publican. El reemplazo no cambió los resultados del
+trabajo.
 
 ## Qué hay
 
@@ -51,6 +61,8 @@ streamlit run app_arbol.py
 2. Desde `trabajo_lactodata/`:
    `jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=7200 notebook_general.ipynb`
    (tarda unos 30 minutos; los resultados se escriben en `trabajo_lactodata/resultados/`).
+
+Todo el trabajo usa la semilla 42.
 
 No se publican los archivos de origen sin anonimizar. Solo hacen falta para volver a armar las planillas de muestras
 adicionales, que ya vienen armadas en `trabajo_lactodata/resultados/excel/`.
