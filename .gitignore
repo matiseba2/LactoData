@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+
+# claves de anonimización, listas privadas y datos sin anonimizar
+*clave*
+*privad*
+*con_nombres*
+**/crudos/
